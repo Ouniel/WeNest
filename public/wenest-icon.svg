@@ -1,0 +1,37 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景圆形 -->
+  <circle cx="64" cy="64" r="60" fill="#2563EB" stroke="#1E40AF" stroke-width="2"/>
+  
+  <!-- 文件夹图标 -->
+  <g transform="translate(24, 32)">
+    <!-- 主文件夹 -->
+    <rect x="0" y="16" width="56" height="40" rx="4" fill="#60A5FA" stroke="#3B82F6" stroke-width="1.5"/>
+    <rect x="0" y="12" width="20" height="8" rx="2" fill="#60A5FA" stroke="#3B82F6" stroke-width="1.5"/>
+    
+    <!-- 嵌套文件夹效果 -->
+    <rect x="8" y="8" width="48" height="36" rx="3" fill="#93C5FD" stroke="#60A5FA" stroke-width="1"/>
+    <rect x="4" y="4" width="16" height="6" rx="1.5" fill="#93C5FD" stroke="#60A5FA" stroke-width="1"/>
+    
+    <!-- 文件图标 -->
+    <g transform="translate(16, 24)">
+      <!-- 文档文件 -->
+      <rect x="0" y="0" width="8" height="10" rx="1" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.5"/>
+      <line x1="2" y1="3" x2="6" y2="3" stroke="#9CA3AF" stroke-width="0.5"/>
+      <line x1="2" y1="5" x2="6" y2="5" stroke="#9CA3AF" stroke-width="0.5"/>
+      <line x1="2" y1="7" x2="5" y2="7" stroke="#9CA3AF" stroke-width="0.5"/>
+      
+      <!-- 图片文件 -->
+      <rect x="12" y="0" width="8" height="10" rx="1" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="0.5"/>
+      <circle cx="14" cy="3" r="1" fill="#10B981"/>
+      <polygon points="13,7 15,5 17,6 19,4 19,9 13,9" fill="#10B981"/>
+      
+      <!-- 整理箭头 -->
+      <g transform="translate(10, 12)">
+        <path d="M0 2 L4 2 L3 0 L7 3 L3 6 L4 4 L0 4 Z" fill="#FBBF24"/>
+      </g>
+    </g>
+  </g>
+  
+  <!-- WeNest 文字 -->
+  <text x="64" y="100" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="12" font-weight="bold">WeNest</text>
+</svg>
